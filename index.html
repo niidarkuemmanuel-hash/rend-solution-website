@@ -305,6 +305,14 @@ footer .brand-logo .bt em{color:#7db3e8}
 nav a{white-space:nowrap}
 @media(max-width:1100px){nav ul{gap:1.3rem}}
 @media(max-width:900px) and (min-width:641px){nav ul{gap:.9rem}nav a{font-size:.7rem;letter-spacing:.5px}.brand-logo .bt{font-size:1.05rem}}
+html,body{max-width:100%}
+body{overflow-x:clip}
+.dash-grid>*,.wr-grid>*,.motion>*,.kpis>*,.work-grid>*,.contact-grid>*,.why-grid>*,.footer-grid>*,.sector-list>*{min-width:0}
+.dash,.wr,.panel,.tscroll{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.wa-fab{bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+@media(max-width:960px){.wr-grid,.dash-grid,.report{grid-template-columns:minmax(0,1fr)}.motion{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.dash{padding:1rem}.kpi b{font-size:1.15rem}.dash-ctl,.dash-ctl label,.dash-ctl select{width:100%}.hero-cta .btn{width:100%;text-align:center}.work-img{aspect-ratio:4/4.5}h1{overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
