@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0057b8" />
+    <title>Rend Solution | Design, Digital & Data Services — Ghana</title>
+<meta name="description" content="Rend Solution provides branding, web development, motion graphics and data services to businesses and churches across Ghana.">
+<style>
+  :root{
+    --blue:#0057b8;
+    --blue-dark:#003d82;
+    --navy:#0a1f44;
+    --ink:#1a1a1a;
+    --charcoal:#404040;
+    --grey:#767676;
+    --line:#dcdcdc;
+    --bg:#ffffff;
+    --bg-alt:#f5f7fa;--surface:#fff;--on-blue:#fff;color-scheme:light;
+  }
+  @media (prefers-color-scheme:dark){:root{--blue:#5aa9ff;--blue-dark:#8cc2ff;--ink:#f1f3f6;--charcoal:#c9ced6;--grey:#9aa3b0;--line:#2b3340;--bg:#0e131b;--bg-alt:#141b26;--surface:#18212e;--navy:#070d18;--on-blue:#04101f;color-scheme:dark}}
+  :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+  html{scroll-padding-top:90px}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:Arial,'Helvetica Neue',Helvetica,sans-serif;
+    color:var(--ink);background:var(--bg);
+    line-height:1.55;font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{width:min(1200px,90%);margin:0 auto;}
+
+  /* ---------- Utility ---------- */
+  .eyebrow{
+    font-size:.75rem;letter-spacing:2.5px;text-transform:uppercase;
+    font-weight:700;color:var(--blue);display:block;margin-bottom:1rem;
+  }
+  h1,h2,h3{line-height:1.15;font-weight:700;}
+  .btn{
+    display:inline-block;background:var(--blue);color:var(--on-blue);
+    padding:.85rem 2rem;font-weight:700;font-size:.9rem;letter-spacing:.5px;
+    transition:background .2s;border:none;cursor:pointer;text-transform:uppercase;
+  }
+  .btn:hover{background:var(--blue-dark);}
+  .btn-ghost{background:transparent;border:2px solid var(--ink);color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink);color:var(--bg);}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:100;background:var(--surface);padding-top:env(safe-area-inset-top,0px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;height:76px;}
+  .brand{font-size:1.35rem;font-weight:800;letter-spacing:.5px;}
+  .brand span{color:var(--blue);}
+  nav ul{display:flex;list-style:none;gap:2.2rem;}
+  nav a{
+    font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;
+    color:var(--charcoal);padding:.4rem 0;border-bottom:3px solid transparent;transition:border-color .2s,color .2s;
+  }
+  nav a:hover{color:var(--blue);border-bottom-color:var(--blue);}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--ink);}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:6.5rem 0 5.5rem;background:linear-gradient(180deg,var(--bg) 0%,var(--bg-alt) 100%);}
+  .hero{position:relative;overflow:hidden;}
+  .hero .wrap{max-width:1200px;position:relative;}
+  .hero-copy{position:relative;z-index:1;max-width:620px;}
+  .hero-art{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(440px,42%);height:auto;z-index:0;}
+  @media (max-width:960px){.hero-art{width:75%;right:-12%;opacity:.16;}}
+  .hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin-bottom:1.4rem;}
+  .hero p.lead{font-size:1.2rem;color:var(--charcoal);max-width:36rem;margin-bottom:2.2rem;}
+  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap;}
+
+  /* ---------- Stats strip ---------- */
+  .stats{background:var(--navy);color:#fff;padding:2.6rem 0;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center;}
+  .stat .num{font-size:2.4rem;font-weight:800;color:#fff;}
+  .stat .lbl{font-size:.8rem;text-transform:uppercase;letter-spacing:1.5px;color:#9fb4d4;margin-top:.3rem;}
+
+  /* ---------- Sections ---------- */
+  section{padding:5.5rem 0;}
+  .section-head{max-width:640px;margin-bottom:3.5rem;}
+  .section-head h2{font-size:clamp(1.7rem,3vw,2.5rem);margin-bottom:1rem;}
+  .section-head p{color:var(--grey);font-size:1.05rem;}
+  .center .section-head{margin-left:auto;margin-right:auto;text-align:center;}
+
+  /* ---------- Services ---------- */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);}
+  .service{padding:2.4rem 2rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s;}
+  .service:hover{background:var(--bg-alt);}
+  .service .num{font-size:.75rem;font-weight:700;color:var(--grey);letter-spacing:2px;}
+  .service h3{font-size:1.15rem;margin:.9rem 0 .7rem;}
+  .service p{color:var(--charcoal);font-size:.93rem;margin-bottom:1.1rem;}
+  .service .more{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--blue);}
+  .service .more::after{content:' →';}
+
+  /* ---------- Portfolio ---------- */
+  .portfolio{background:var(--bg-alt);}
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.5rem;}
+  .filter-btn{
+    background:var(--surface);border:1px solid var(--line);padding:.55rem 1.3rem;font-family:inherit;
+    font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--charcoal);
+    cursor:pointer;transition:all .2s;
+  }
+  .filter-btn:hover{border-color:var(--blue);color:var(--blue);}
+  .filter-btn.active{background:var(--blue);border-color:var(--blue);color:var(--on-blue);}
+
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+  .work-item{background:var(--surface);border:1px solid var(--line);transition:transform .2s, box-shadow .2s;cursor:pointer;}
+  .work-item:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(10,31,68,.12);}
+  .work-item.hidden{display:none;}
+  .work-img{
+    aspect-ratio:4/3;background:
+      linear-gradient(135deg,var(--bg-alt) 0%,var(--line) 100%);color:var(--ink);
+    display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+  }
+  .work-img .tag{
+    position:absolute;top:.9rem;left:.9rem;background:var(--navy);color:#fff;
+    font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:.3rem .7rem;
+  }
+  .work-img svg{width:64px;height:64px;opacity:.35;}
+  .work-info{padding:1.3rem 1.4rem 1.5rem;}
+  .work-info h3{font-size:1rem;margin-bottom:.3rem;}
+  .work-info p{font-size:.86rem;color:var(--grey);}
+  .portfolio-note{
+    margin-top:2.2rem;font-size:.85rem;color:var(--grey);text-align:center;
+  }
+  .portfolio-note a{color:var(--blue);font-weight:700;}
+
+  /* ---------- About / Why ---------- */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+  .why-grid .left h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:1.2rem;}
+  .why-grid .left p{color:var(--charcoal);margin-bottom:1.4rem;}
+  .principles{list-style:none;}
+  .principles li{padding:1.4rem 0;border-top:1px solid var(--line);display:flex;gap:1.4rem;}
+  .principles li:last-child{border-bottom:1px solid var(--line);}
+  .principles .n{
+    flex:0 0 32px;height:32px;background:var(--blue);color:var(--on-blue);font-weight:800;font-size:.85rem;
+    display:flex;align-items:center;justify-content:center;margin-top:.2rem;
+  }
+  .principles h4{font-size:1rem;margin-bottom:.35rem;}
+  .principles p{color:var(--grey);font-size:.92rem;}
+
+  /* ---------- Sectors ---------- */
+  .sectors{background:var(--bg-alt);}
+  .sectors p{color:var(--grey);max-width:38rem;}
+  .sector-list{display:flex;flex-wrap:wrap;gap:0;margin-top:2.5rem;border-top:1px solid var(--line);border-left:1px solid var(--line);background:var(--surface);}
+  .sector{flex:1 1 25%;min-width:200px;padding:1.8rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700;font-size:.95rem;}
+  .sector span{display:block;font-weight:400;color:var(--grey);font-size:.85rem;margin-top:.4rem;}
+
+  /* ---------- Testimonials ---------- */
+  .testimonials{background:var(--navy);color:#fff;}
+  .testimonials .section-head h2{color:#fff;}
+  .testimonials .section-head p{color:#9fb4d4;}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;}
+  .quote{border-top:3px solid var(--blue);padding-top:1.6rem;}
+  .quote p{font-size:1.05rem;color:#e6e6e6;margin-bottom:1.4rem;}
+  .quote .who{font-weight:700;font-size:.9rem;}
+  .quote .who small{display:block;color:#9fb4d4;font-weight:400;margin-top:.2rem;}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start;}
+  .contact-info p{color:var(--grey);margin-bottom:2rem;}
+  .contact-line{padding:1.3rem 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;font-size:.95rem;}
+  .contact-line:last-of-type{border-bottom:1px solid var(--line);}
+  .contact-line .k{font-weight:700;text-transform:uppercase;font-size:.75rem;letter-spacing:1.5px;color:var(--grey);padding-top:.15rem;}
+  .contact-line .v{text-align:right;font-weight:600;}
+  .contact-line .v a:hover{color:var(--blue);}
+  form label{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--charcoal);margin-bottom:.5rem;}
+  form input,form select,form textarea{
+    width:100%;padding:.85rem 1rem;border:1px solid var(--line);background:var(--surface);
+    font-family:inherit;font-size:.95rem;margin-bottom:1.4rem;color:var(--ink);
+  }
+  form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--blue);}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+  .form-note{font-size:.82rem;color:var(--grey);margin-top:1rem;}
+  .form-note a{color:var(--blue);font-weight:600;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:#9fb4d4;padding:4rem 0 2rem;font-size:.88rem;}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;}
+  footer .brand{color:#fff;font-size:1.3rem;font-weight:800;display:block;margin-bottom:1rem;}
+  footer h5{color:#fff;font-size:.75rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:1.2rem;}
+  footer ul{list-style:none;}
+  footer li{margin-bottom:.7rem;}
+  footer a:hover{color:#fff;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.6rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:960px){
+    .services-grid{grid-template-columns:1fr 1fr;}
+    .work-grid{grid-template-columns:1fr 1fr;}
+    .quotes{grid-template-columns:1fr;}
+    .why-grid,.contact-grid{grid-template-columns:1fr;gap:3rem;}
+    .stats-grid{grid-template-columns:1fr 1fr;gap:2.5rem 1rem;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:640px){
+    nav{position:absolute;top:calc(76px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);display:none;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:0;}
+    nav li{border-top:1px solid var(--line);}
+    nav a{display:block;padding:1rem 5%;border:none;}
+    .menu-toggle{display:block;}
+    .services-grid,.work-grid{grid-template-columns:1fr;}
+    .form-row{grid-template-columns:1fr;}
+    .sector{flex:1 1 50%;}
+  }
+  .quote h3{font-size:1.1rem;color:#fff;margin-bottom:.6rem}
+  .faq{max-width:760px}
+  .faq details{border-top:1px solid var(--line);padding:1.2rem 0}
+  .faq details:last-child{border-bottom:1px solid var(--line)}
+  .faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  .faq summary::after{content:'+';color:var(--blue);font-size:1.3rem;line-height:1}
+  .faq details[open] summary::after{content:'−'}
+  .faq details p{color:var(--charcoal);margin-top:.8rem;font-size:.95rem}
+  .wa-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:90;background:#128c4a;color:#fff;padding:.85rem 1.3rem;border-radius:999px;font-weight:700;font-size:.85rem;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.work-img{aspect-ratio:4/5;background:var(--bg-alt)}
+.work-img img{width:100%;height:100%;object-fit:contain}
+.work-item:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#lightbox{border:none;padding:0;background:transparent;max-width:92vw;max-height:92vh;margin:auto;overflow:visible}
+#lightbox::backdrop{background:rgba(5,10,20,.85)}
+#lightbox img{max-width:92vw;max-height:88vh;display:block;margin:auto;border-radius:6px}
+#lbClose{position:absolute;top:-14px;right:-14px;width:38px;height:38px;border-radius:50%;border:none;background:#fff;color:#0a1f44;font-size:1.5rem;line-height:1;cursor:pointer;z-index:2}
+.work-link{display:block;color:inherit}
+.work-sub{font-size:.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--grey);margin:0 0 1rem}
+.work-grid-2{grid-template-columns:repeat(2,1fr);margin-bottom:3rem}
+.work-link .work-img{aspect-ratio:16/10}
+.work-link .work-img img{object-fit:cover;object-position:top}
+@media(max-width:640px){.work-grid-2{grid-template-columns:1fr}}
+.motion{display:grid;grid-template-columns:1.6fr 1fr;border:1px solid var(--line);background:var(--surface);margin-bottom:3rem}
+.stage{display:block;width:100%;position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#0a1f44,#0057b8);overflow:hidden;color:#fff}
+.ring{position:absolute;left:50%;top:50%;width:60%;aspect-ratio:1;margin:-30% 0 0 -30%;border:2px solid rgba(255,255,255,.4);border-radius:50%;animation:ring 8s ease-out infinite}
+@keyframes ring{0%{transform:scale(.2);opacity:0}12%{opacity:1}60%,100%{transform:scale(1.25);opacity:0}}
+.bar{position:absolute;left:0;height:7%;transform:translateX(-101%);animation:bar 8s cubic-bezier(.7,0,.2,1) infinite}
+.b1{top:16%;width:38%;background:#5aa9ff}.b2{top:24%;width:24%;background:#fff;animation-delay:.12s}.b3{top:32%;width:48%;background:#f5b301;animation-delay:.24s}
+@keyframes bar{0%,4%{transform:translateX(-101%)}20%,80%{transform:none}96%,100%{transform:translateX(101%)}}
+.title{position:absolute;left:8%;bottom:30%;font-weight:800;font-size:clamp(1.3rem,3.6vw,2.7rem);line-height:1.1;display:flex;flex-wrap:wrap;gap:0 .3em}
+.w{display:inline-block;white-space:nowrap}
+.l{display:inline-block;opacity:0;transform:translateY(60%);animation:letter 8s ease infinite;animation-delay:calc(var(--i)*.05s)}
+@keyframes letter{0%,16%{opacity:0;transform:translateY(60%)}26%,78%{opacity:1;transform:none}90%,100%{opacity:0;transform:translateY(-40%)}}
+.sub{position:absolute;left:8%;bottom:20%;font-size:clamp(.55rem,1.2vw,.85rem);letter-spacing:.25em;text-transform:uppercase;color:#bcd6f5;opacity:0;animation:sub 8s ease infinite}
+@keyframes sub{0%,40%{opacity:0;transform:translateX(-24px)}50%,78%{opacity:1;transform:none}90%,100%{opacity:0}}
+.tl{position:absolute;left:5%;right:5%;bottom:7%;height:3px;background:rgba(255,255,255,.25)}
+.tl i{display:block;height:100%;background:#fff;width:0;animation:tl 8s linear infinite}
+@keyframes tl{to{width:100%}}
+.motion-info{padding:2.2rem 2rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.motion-info h3{font-size:1.3rem;margin-bottom:.8rem}
+.motion-info p{color:var(--charcoal);font-size:.95rem;margin-bottom:1.5rem}
+@media(max-width:960px){.motion{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.stage *{animation:none!important}.l,.sub{opacity:1!important;transform:none!important}.bar{transform:none!important}.ring{opacity:0}.tl i{width:100%}}
+.dash{border:1px solid var(--line);background:var(--surface);padding:1.6rem;margin-bottom:3rem}
+.dash-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.dash-top h3{font-size:1.3rem}
+.dash-ctl{display:flex;gap:.8rem;flex-wrap:wrap}
+.dash-ctl label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;color:var(--grey);display:block}
+.dash-ctl select{display:block;margin-top:.3rem;padding:.5rem .7rem;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-bottom:1rem}
+.kpi{background:var(--bg-alt);padding:1rem;border-left:3px solid var(--blue)}
+.kpi span{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--grey);font-weight:700}
+.kpi b{font-size:1.5rem}
+.dash-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1rem}
+.panel{background:var(--bg-alt);padding:1rem 1.1rem}
+.panel h4{font-size:.78rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--grey);margin-bottom:.6rem}
+.panel svg{width:100%;height:auto;display:block}
+.legend{list-style:none;font-size:.82rem;margin-top:.5rem}
+.legend li{display:flex;justify-content:space-between;gap:.5rem;padding:.2rem 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:.5rem}
+.dash-note{font-size:.82rem;color:var(--grey);margin-top:1rem}
+.dash-note a{color:var(--blue);font-weight:700}
+.report{grid-template-columns:1fr 1.2fr}
+.report-thumb{background:var(--bg-alt);padding:1.6rem;display:flex;justify-content:center;align-items:center}
+.report-thumb img{max-height:440px;width:auto;box-shadow:0 10px 30px rgba(10,31,68,.25)}
+@media(max-width:960px){.kpis{grid-template-columns:1fr 1fr}.dash-grid,.report{grid-template-columns:1fr}}
+.wr-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.tscroll{overflow-x:auto}
+.wr table{border-collapse:collapse;width:100%;font-size:.78rem;white-space:nowrap}
+.wr th{text-align:left;font-size:.66rem;text-transform:uppercase;letter-spacing:1px;color:var(--grey);padding:.4rem .5rem;border-bottom:2px solid var(--line)}
+.wr td{padding:.4rem .5rem;border-bottom:1px solid var(--line)}
+.wr td.chg{background:rgba(26,155,90,.18)}
+.wr tr.dup td{text-decoration:line-through;color:var(--grey);background:rgba(214,69,69,.1)}
+.wr td.miss{color:#d64545;font-weight:700}
+.wr .empty{padding:2rem 1rem;color:var(--grey);text-align:center;font-size:.9rem}
+.wr-steps{list-style:none;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.5rem;font-size:.82rem}
+.wr-steps li{padding:.6rem .8rem;background:var(--bg-alt);color:var(--grey);border-left:3px solid var(--line);transition:all .3s}
+.wr-steps li.done{color:var(--ink);border-left-color:#1a9b5a}
+.wr-steps li.done::before{content:"✓ ";color:#1a9b5a;font-weight:700}
+.wr-sum{margin-top:1rem;font-weight:700;font-size:.95rem}
+.wr .btn:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:960px){.wr-grid{grid-template-columns:1fr}}
+.brand-logo{display:flex;align-items:center;gap:.7rem;line-height:1}
+.brand-logo img{width:42px;height:42px;border-radius:10px;flex:none}
+.brand-logo .bt{color:inherit;font-size:1.25rem;font-weight:800;letter-spacing:.3px}
+.brand-logo .bt b{font-weight:800;letter-spacing:1px}
+.brand-logo .bt em{font-style:normal;color:var(--blue)}
+footer .brand-logo{display:flex;margin-bottom:1rem}
+footer .brand-logo .bt em{color:#7db3e8}
+nav a{white-space:nowrap}
+@media(max-width:1100px){nav ul{gap:1.3rem}}
+@media(max-width:900px) and (min-width:641px){nav ul{gap:.9rem}nav a{font-size:.7rem;letter-spacing:.5px}.brand-logo .bt{font-size:1.05rem}}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="wrap header-inner">
+    <a href="#top" class="brand brand-logo" aria-label="Rend Solution home"><img src="images/logo-icon-512.png" alt="" width="42" height="42"><span class="bt"><b>REND</b> <em>Solution</em></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <svg class="hero-art" viewBox="0 0 520 440" role="img" aria-label="Preview of a poster design, a website and a sales dashboard">
+      <defs>
+        <linearGradient id="gp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1f44"/><stop offset=".55" stop-color="#0057b8"/><stop offset="1" stop-color="#2aa1ff"/></linearGradient>
+        <linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8bff" stop-opacity=".35"/><stop offset="1" stop-color="#2a8bff" stop-opacity="0"/></linearGradient>
+        <radialGradient id="gl"><stop offset="0" stop-color="#2a8bff" stop-opacity=".35"/><stop offset="1" stop-color="#2a8bff" stop-opacity="0"/></radialGradient>
+        <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="var(--line)"/></pattern>
+        <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0a1f44" flood-opacity=".28"/></filter>
+      </defs>
+      <rect width="520" height="440" fill="url(#dots)" opacity=".7"/>
+      <circle cx="300" cy="220" r="210" fill="url(#gl)"/>
+      <g transform="translate(24 80) rotate(-7 100 140)" filter="url(#sh)">
+        <rect width="200" height="270" rx="14" fill="url(#gp)"/>
+        <circle cx="160" cy="62" r="68" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="20"/>
+        <rect x="20" y="24" width="64" height="20" rx="10" fill="#fff" fill-opacity=".18"/>
+        <text x="32" y="38" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fff" letter-spacing="1.5">LIVE</text>
+        <text x="20" y="172" font-family="Arial,sans-serif" font-size="32" font-weight="800" fill="#fff">SUNDAY</text>
+        <text x="20" y="196" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#bcd6f5" letter-spacing="3">CELEBRATION</text>
+        <rect x="20" y="212" width="46" height="3" fill="#5aa9ff"/>
+        <text x="20" y="242" font-family="Arial,sans-serif" font-size="11" fill="#fff" fill-opacity=".85">9:00 AM · ACCRA, GHANA</text>
+      </g>
+      <g transform="translate(170 36)" filter="url(#sh)">
+        <rect width="300" height="206" rx="12" fill="var(--surface)" stroke="var(--line)"/>
+        <path d="M0 32h300" stroke="var(--line)"/>
+        <circle cx="18" cy="16" r="4.5" fill="#ff6b6b"/><circle cx="33" cy="16" r="4.5" fill="#ffc94d"/><circle cx="48" cy="16" r="4.5" fill="#4cd08a"/>
+        <rect x="80" y="8" width="140" height="16" rx="8" fill="var(--bg-alt)"/>
+        <rect x="22" y="56" width="150" height="14" rx="4" fill="var(--ink)"/>
+        <rect x="22" y="78" width="112" height="14" rx="4" fill="var(--ink)"/>
+        <rect x="22" y="106" width="136" height="6" rx="3" fill="var(--line)"/>
+        <rect x="22" y="119" width="104" height="6" rx="3" fill="var(--line)"/>
+        <rect x="22" y="146" width="88" height="28" rx="14" fill="url(#gp)"/>
+        <rect x="118" y="146" width="70" height="28" rx="14" fill="none" stroke="var(--line)"/>
+        <rect x="196" y="52" width="86" height="130" rx="10" fill="url(#gp)"/>
+        <circle cx="239" cy="98" r="22" fill="#fff" fill-opacity=".22"/>
+        <path d="M196 160c20-22 40-6 58-18s22-10 28-4v44h-86z" fill="#fff" fill-opacity=".18"/>
+      </g>
+      <g transform="translate(250 236)" filter="url(#sh)">
+        <rect width="240" height="176" rx="12" fill="var(--surface)" stroke="var(--line)"/>
+        <text x="18" y="28" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="var(--grey)" letter-spacing="1.2">MONTHLY REVENUE</text>
+        <text x="18" y="58" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="var(--ink)">GH₵ 48.2k</text>
+        <rect x="150" y="40" width="56" height="20" rx="10" fill="#1a9b5a" fill-opacity=".15"/>
+        <text x="162" y="54" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#1a9b5a">▲ 12.4%</text>
+        <path d="M18 150L52 132 86 140 120 112 154 120 188 86 222 94V160H18Z" fill="url(#ga)"/>
+        <path d="M18 150L52 132 86 140 120 112 154 120 188 86 222 94" fill="none" stroke="url(#gp)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="222" cy="94" r="5" fill="var(--surface)" stroke="#0057b8" stroke-width="3"/>
+      </g>
+      <g transform="translate(34 372)" filter="url(#sh)">
+        <rect width="132" height="40" rx="20" fill="var(--surface)" stroke="var(--line)"/>
+        <circle cx="26" cy="20" r="9" fill="#0a1f44"/><circle cx="52" cy="20" r="9" fill="#0057b8"/><circle cx="78" cy="20" r="9" fill="#5aa9ff"/><circle cx="104" cy="20" r="9" fill="#f5b301"/>
+      </g>
+    </svg>
+    <div class="hero-copy">
+    <span class="eyebrow">Design · Digital · Data — Accra, Ghana</span>
+    <h1>Helping Ghanaian businesses and churches present better, work smarter and grow.</h1>
+    <p class="lead">Rend Solution delivers corporate-grade branding, web development, motion graphics and data services — at prices built for the Ghanaian market.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn">Request a Quote</a>
+      <a href="#work" class="btn btn-ghost">View Our Work</a>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><div class="num">8</div><div class="lbl">Service Lines</div></div>
+    <div class="stat"><div class="num">24h</div><div class="lbl">Typical Quote Response</div></div>
+    <div class="stat"><div class="num">6</div><div class="lbl">Days a Week, Mon–Sat</div></div>
+    <div class="stat"><div class="num">GH₵</div><div class="lbl">Cedi Pricing</div></div>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What we do</span>
+      <h2>Services across design, digital and data</h2>
+      <p>Eight specialised service lines, one accountable partner. Engage us for a single project or a monthly retainer.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service"><span class="num">01</span><h3>Flyers &amp; Branding</h3><p>Event flyers, church programs, logos, business cards and complete brand identity systems — print-ready and consistent everywhere.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">02</span><h3>Canva &amp; Affinity Template Packs</h3><p>Editable template systems for social media, announcements and weekly bulletins — empowering your in-house team.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">03</span><h3>Web &amp; Frontend Development</h3><p>Fast, mobile-first websites with WhatsApp integration, event calendars and giving/donation links for churches and SMEs.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">04</span><h3>Motion Graphics &amp; Video</h3><p>Intro animations, announcement reels, lyric videos and event recap edits that keep your audience engaged.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">05</span><h3>Data Wrangling &amp; Preparation</h3><p>Membership lists, sales records and attendance data — cleaned, deduplicated, merged and structured for analysis.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">06</span><h3>Report Writing</h3><p>Clear, professionally formatted reports — project updates, donor reports, annual reviews and organisational records.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">07</span><h3>Dashboards &amp; Visualisation</h3><p>Live dashboards in Excel, Power BI or Looker Studio — track giving, attendance, sales and KPIs at a glance.</p><a href="#contact" class="more">Enquire</a></div>
+      <div class="service"><span class="num">08</span><h3>Retainers &amp; Bundles</h3><p>Monthly packages for churches and SMEs — design, web and data support under a single predictable fee.</p><a href="#contact" class="more">Enquire</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO / OUR WORK -->
+
+<section class="portfolio" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Our Work</span>
+          <h2>Selected projects</h2>
+          <p>A selection of websites and flyers we have created. Open a website to visit it live, or tap a flyer to view it larger.</p>
+        </div>
+        <h3 class="work-sub">Websites</h3>
+        <div class="work-grid work-grid-2">
+          <a class="work-item work-link" href="https://robertson-portfolio.netlify.app" target="_blank" rel="noopener">
+            <div class="work-img">
+              <span class="tag">Web</span>
+              <img src="images/site-portfolio.png" alt="Screenshot of the Emmanuel Robertson portfolio website" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Personal Portfolio Website</h3>
+              <p>Responsive portfolio for a business analytics student, designer and frontend developer. Visit live site →</p>
+            </div>
+          </a>
+
+          <a class="work-item work-link" href="https://redcarpetplaza.netlify.app" target="_blank" rel="noopener">
+            <div class="work-img">
+              <span class="tag">Web</span>
+              <img src="images/site-redcarpet.png" alt="Screenshot of the Red Carpet Plaza website" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Red Carpet Plaza</h3>
+              <p>Website for a carpet installation and flooring business, with services, gallery and quote request. Visit live site →</p>
+            </div>
+          </a>
+        </div>
+        <h3 class="work-sub">Motion Graphics</h3>
+        <div class="motion">
+          <video class="stage" src="images/reel.mp4" poster="images/reel-poster.jpg" controls loop playsinline preload="metadata" aria-label="Rend Solution promo reel"></video>
+          <div class="motion-info">
+            <span class="eyebrow">Motion</span>
+            <h3>Motion Graphics Showcase</h3>
+            <p>Intro animations, announcement reels, lyric videos and event recap edits. Press play to watch our 12-second promo reel.</p>
+            <a class="btn" href="https://wa.me/233591599130?text=Hello%20Rend%20Solution%2C%20I%27d%20like%20to%20see%20your%20motion%20graphics%20reel." target="_blank" rel="noopener">Request our motion reel</a>
+          </div>
+        </div>
+        <h3 class="work-sub">Data &amp; Dashboards</h3>
+        <div class="dash">
+          <div class="dash-top">
+            <div><span class="eyebrow" style="margin-bottom:.4rem">Interactive sample · demo data</span><h3>Retail Sales Dashboard</h3></div>
+            <div class="dash-ctl">
+              <label>Category <select id="dCat"><option value="-1">All categories</option><option value="0">Provisions</option><option value="1">Beverages</option><option value="2">Toiletries</option><option value="3">Household</option></select></label>
+              <label>Period <select id="dPer"><option value="6">Last 6 months</option><option value="3">Last 3 months</option></select></label>
+            </div>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><span>Revenue</span><b id="kRev"></b></div>
+            <div class="kpi"><span>Orders</span><b id="kOrd"></b></div>
+            <div class="kpi"><span>Avg. order</span><b id="kAvg"></b></div>
+            <div class="kpi"><span>Growth</span><b id="kGro"></b></div>
+          </div>
+          <div class="dash-grid">
+            <div class="panel"><h4>Revenue by month (GH₵ thousand)</h4><div id="dBars"></div></div>
+            <div class="panel"><h4>Share by category</h4><div id="dDonut"></div><ul id="dLegend" class="legend"></ul></div>
+          </div>
+          <p class="dash-note">Demo data for illustration. We build dashboards like this in Excel, Power BI or Looker Studio from your own records. <a href="https://wa.me/233591599130?text=Hello%20Rend%20Solution%2C%20I%27d%20like%20a%20dashboard%20for%20my%20business%20or%20church." target="_blank" rel="noopener">Request a dashboard →</a></p>
+        </div>
+
+        <h3 class="work-sub">Data Wrangling &amp; Preparation</h3>
+        <div class="dash wr" id="wr">
+          <div class="dash-top">
+            <div><span class="eyebrow" style="margin-bottom:.4rem">Interactive sample · fictional data</span><h3>From messy list to analysis-ready</h3></div>
+            <div class="dash-ctl"><button type="button" class="btn" id="wrGo">Clean the data</button><button type="button" class="btn btn-ghost" id="wrReset" hidden>Reset</button></div>
+          </div>
+          <div class="wr-grid">
+            <div class="panel"><h4>Before: messy member list</h4><div class="tscroll"><table id="wrRaw"></table></div></div>
+            <div class="panel"><h4>After: clean and structured</h4><div class="tscroll"><table id="wrOut"></table></div></div>
+          </div>
+          <ul class="wr-steps" id="wrSteps">
+            <li>Trim extra spaces and fix name capitalisation</li>
+            <li>Standardise phone numbers to one format</li>
+            <li>Convert mixed date formats to YYYY-MM-DD</li>
+            <li>Tidy branch and status labels</li>
+            <li>Remove duplicate records and flag missing values</li>
+          </ul>
+          <p class="wr-sum" id="wrSum" aria-live="polite"></p>
+          <div class="hero-cta" style="margin-top:1rem"><a class="btn btn-ghost" href="images/messy-sample.csv" download>Download messy CSV</a><a class="btn btn-ghost" href="images/clean-sample.csv" download>Download clean CSV</a></div>
+          <p class="dash-note">We clean membership lists, sales records, attendance sheets and survey data so they are ready for reporting and dashboards. <a href="https://wa.me/233591599130?text=Hello%20Rend%20Solution%2C%20I%27d%20like%20help%20cleaning%20and%20preparing%20my%20data." target="_blank" rel="noopener">Get your data cleaned →</a></p>
+        </div>
+
+        <h3 class="work-sub">Report Writing</h3>
+        <div class="motion report">
+          <a class="report-thumb" href="images/sample-report.pdf" target="_blank" rel="noopener" aria-label="Open the sample report (PDF)"><img src="images/sample-report-p1.png" alt="First page of the sample Quarterly Giving and Attendance Review report" loading="lazy" /></a>
+          <div class="motion-info">
+            <span class="eyebrow">Report</span>
+            <h3>Quarterly Giving &amp; Attendance Review</h3>
+            <p>A two-page sample report with an executive summary, key figures, a chart, findings and recommendations. It uses fictional data to show our style of clear, committee-ready reporting.</p>
+            <div class="hero-cta"><a class="btn" href="images/sample-report.pdf" target="_blank" rel="noopener">Read the sample report</a><a class="btn btn-ghost" href="https://wa.me/233591599130?text=Hello%20Rend%20Solution%2C%20I%27d%20like%20to%20request%20a%20report." target="_blank" rel="noopener">Request a report</a></div>
+          </div>
+        </div>
+        <h3 class="work-sub">Flyers &amp; Branding</h3>
+        <div class="work-grid">
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View flyer design 01">
+            <div class="work-img">
+              <span class="tag">Flyer</span>
+              <img src="images/flyer1.jpg" alt="Flyer design 01 by Rend Solution" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Flyer Design 01</h3>
+              <p>Print and social media flyer. Tap to enlarge.</p>
+            </div>
+          </div>
+
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View flyer design 02">
+            <div class="work-img">
+              <span class="tag">Flyer</span>
+              <img src="images/flyer2.jpg" alt="Flyer design 02 by Rend Solution" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Flyer Design 02</h3>
+              <p>Print and social media flyer. Tap to enlarge.</p>
+            </div>
+          </div>
+
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View flyer design 03">
+            <div class="work-img">
+              <span class="tag">Flyer</span>
+              <img src="images/flyer3.jpg" alt="Flyer design 03 by Rend Solution" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Flyer Design 03</h3>
+              <p>Print and social media flyer. Tap to enlarge.</p>
+            </div>
+          </div>
+
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View flyer design 04">
+            <div class="work-img">
+              <span class="tag">Flyer</span>
+              <img src="images/flyer4.jpg" alt="Flyer design 04 by Rend Solution" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Flyer Design 04</h3>
+              <p>Print and social media flyer. Tap to enlarge.</p>
+            </div>
+          </div>
+
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View flyer design 05">
+            <div class="work-img">
+              <span class="tag">Flyer</span>
+              <img src="images/flyer5.jpg" alt="Flyer design 05 by Rend Solution" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>Flyer Design 05</h3>
+              <p>Print and social media flyer. Tap to enlarge.</p>
+            </div>
+          </div>
+        </div>
+        <p class="portfolio-note">
+          Want to see more? <a href="https://wa.me/233591599130" target="_blank" rel="noopener">Request our full portfolio on WhatsApp</a>.
+        </p>
+      </div>
+    </section>
+    <dialog id="lightbox"><button type="button" id="lbClose" aria-label="Close">×</button><img id="lbImg" alt="" /></dialog>
+
+<!-- About -->
+<section id="about">
+  <div class="wrap why-grid">
+    <div class="left">
+      <span class="eyebrow">Why Rend Solution</span>
+      <h2>A professional standard, priced for Ghana.</h2>
+      <p>Big-firm quality without big-firm overheads. We combine design, technology and data discipline to serve a market that is often underserved by both agencies and freelancers.</p>
+      <p>From a single Sunday flyer to a full digital presence for your organisation, we treat every engagement with the same rigour.</p>
+    </div>
+    <ul class="principles">
+      <li><span class="n">1</span><div><h4>Ghana-first pricing</h4><p>Fair rates in cedis, flexible payment terms, and packages designed around local budgets.</p></div></li>
+      <li><span class="n">2</span><div><h4>Speed with discipline</h4><p>Most design work delivered within days, backed by clear scope and agreed timelines.</p></div></li>
+      <li><span class="n">3</span><div><h4>Plain-language delivery</h4><p>No jargon. We explain options clearly and document everything we hand over.</p></div></li>
+      <li><span class="n">4</span><div><h4>One accountable partner</h4><p>Design, web, video and data from one team — one contact, one standard of quality.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Sectors -->
+<section class="sectors" id="clients">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Who we serve</span>
+      <h2>Sectors we work with</h2>
+      <p>We understand the operational realities of each sector we serve — and tailor our deliverables accordingly.</p>
+    </div>
+    <div class="sector-list">
+      <div class="sector">Churches &amp; Ministries<span>Branding, bulletins, media, giving data</span></div>
+      <div class="sector">Retail &amp; Trading<span>Flyers, price lists, sales dashboards</span></div>
+      <div class="sector">Schools &amp; Training<span>Prospectuses, reports, admin systems</span></div>
+      <div class="sector">NGOs &amp; Donor Projects<span>Proposals, donor reports, M&amp;E data</span></div>
+      <div class="sector">Healthcare &amp; Clinics<span>Branding, patient data, reports</span></div>
+      <div class="sector">Hospitality &amp; Events<span>Menus, promo videos, booking sites</span></div>
+      <div class="sector">Professional Services<span>Profiles, decks, dashboards</span></div>
+      <div class="sector">Startups &amp; SMEs<span>Identity, web launch, analytics</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="testimonials" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps from idea to delivery</h2>
+      <p>A simple, transparent process with clear scope at every stage.</p>
+    </div>
+    <div class="quotes">
+      <div class="quote"><h3>1. Brief</h3><p>Tell us what you need via WhatsApp or the form. We reply with a clear scope, quote and timeline.</p></div>
+      <div class="quote"><h3>2. Build</h3><p>We design, develop or analyse, sharing progress so you can review and give feedback.</p></div>
+      <div class="quote"><h3>3. Deliver</h3><p>You receive final files with plain-language documentation so your team can use them confidently.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq">
+      <details><summary>How do I request a quote?</summary><p>Use the form below or message us on WhatsApp with your service, timeline and budget range. We aim to respond within 24 hours.</p></details>
+      <details><summary>Can you work with a single project or only retainers?</summary><p>Both. Engage us for a one-off flyer, website or report, or choose a monthly retainer for ongoing support.</p></details>
+      <details><summary>Which tools do you use for dashboards?</summary><p>Excel, Power BI or Looker Studio, depending on what your team already uses.</p></details>
+      <details><summary>Will my team be able to edit the designs?</summary><p>Yes. Our Canva and Affinity template packs are built so your in-house team can update announcements and bulletins themselves.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow">Contact</span>
+      <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:1rem;">Start a conversation</h2>
+      <p>Tell us about your project and we will respond with a clear scope, quote and timeline — typically within 24 hours.</p>
+      <div class="contact-line"><span class="k">Phone / WhatsApp</span><span class="v"><a href="https://wa.me/233591599130" target="_blank" rel="noopener">+233 59 159 9130</a></span></div>
+      <div class="contact-line"><span class="k">Email</span><span class="v"><a href="mailto:rendsolutions@gmail.com">rendsolutions@gmail.com</a></span></div>
+      <div class="contact-line"><span class="k">Office</span><span class="v">Accra, Ghana</span></div>
+      <div class="contact-line"><span class="k">Hours</span><span class="v">Mon–Sat, 8:00 – 18:00 GMT</span></div>
+    </div>
+    <form id="quoteForm">
+      <div class="form-row">
+        <div><label for="name">Full Name *</label><input type="text" id="name" required placeholder="Your name"></div>
+        <div><label for="phone">Phone / WhatsApp *</label><input type="tel" id="phone" required placeholder="024 000 0000"></div>
+      </div>
+      <label for="org">Organisation</label>
+      <input type="text" id="org" placeholder="Business or church name">
+      <label for="service">Service Required *</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option>Flyers &amp; Branding</option>
+        <option>Canva / Affinity Template Pack</option>
+        <option>Website / Frontend Development</option>
+        <option>Motion Graphics &amp; Video</option>
+        <option>Data Wrangling / Preparation</option>
+        <option>Report Writing</option>
+        <option>Dashboard / Visualisation</option>
+        <option>Retainer / Bundle</option>
+        <option>Other</option>
+      </select>
+      <label for="message">Project Details *</label>
+      <textarea id="message" rows="5" required placeholder="Briefly describe what you need, your timeline and any budget range."></textarea>
+      <button type="submit" class="btn" style="width:100%;">Send Enquiry via WhatsApp</button>
+      <p class="form-note">Submitting opens WhatsApp with your message pre-filled. You can also email us directly at <a href="mailto:rendsolutions@gmail.com">rendsolutions@gmail.com</a>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="brand brand-logo"><img src="images/logo-icon-512.png" alt="" width="42" height="42"><span class="bt"><b>REND</b> <em>Solution</em></span></span>
+        <p>Professional design, digital and data services for businesses and churches across Ghana.</p>
+        <p style="margin-top:.8rem;color:#fff;font-weight:700;letter-spacing:.5px">Create · Innovate · Elevate</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Branding &amp; Flyers</a></li>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Motion Graphics</a></li>
+          <li><a href="#services">Data Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#clients">Sectors</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="https://wa.me/233591599130" target="_blank" rel="noopener">+233 59 159 9130</a></li>
+          <li><a href="mailto:rendsolutions@gmail.com">rendsolutions@gmail.com</a></li>
+          <li>Accra, Ghana</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Rend Solution. All rights reserved.</span>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/233591599130" target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+  // Mobile menu
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', nav.classList.toggle('open')));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Portfolio filters
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const workItems = document.querySelectorAll('.work-item');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      workItems.forEach(item => {
+        item.classList.toggle('hidden', f !== 'all' && item.dataset.cat !== f);
+      });
+    });
+  });
+
+  // WhatsApp form — replace 233000000000 with your real number (country code, no '+')
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const g = id => document.getElementById(id).value;
+    const text = encodeURIComponent(
+      "Hello Rend Solution, I'd like to request a quote.\n\n" +
+      "Name: " + g('name') + "\n" +
+      "Phone: " + g('phone') + "\n" +
+      "Organisation: " + (g('org') || '—') + "\n" +
+      "Service: " + g('service') + "\n\n" +
+      "Details: " + g('message')
+    );
+    window.open('https://wa.me/233591599130?text=' + text, '_blank');
+  });
+
+      // Flyer lightbox
+      const dlg = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const openItem = (item) => {
+        const im = item.querySelector("img");
+        lbImg.src = im.src;
+        lbImg.alt = im.alt;
+        dlg.showModal();
+      };
+      document.querySelectorAll(".work-item:not(.work-link)").forEach((item) => {
+        item.addEventListener("click", () => openItem(item));
+        item.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openItem(item); }
+        });
+      });
+      document.getElementById("lbClose").addEventListener("click", () => dlg.close());
+      dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+
+      // Sample dashboard
+      (() => {
+        const M = ["Jan","Feb","Mar","Apr","May","Jun"];
+        const C = [
+          { n: "Provisions", c: "#0057b8", p: 42, r: [18.2,19.5,21.0,20.4,23.1,24.6] },
+          { n: "Beverages", c: "#5aa9ff", p: 35, r: [11.4,12.0,12.8,14.2,15.0,16.3] },
+          { n: "Toiletries", c: "#f5b301", p: 28, r: [7.2,7.0,7.9,8.3,8.1,9.0] },
+          { n: "Household", c: "#7a8aa3", p: 60, r: [5.1,5.6,5.4,6.0,6.5,6.9] },
+        ];
+        const $ = (id) => document.getElementById(id);
+        const fmt = (n) => Math.round(n).toLocaleString("en-GB");
+        function render() {
+          const cat = +$("dCat").value, per = +$("dPer").value, from = 6 - per;
+          const idx = [...Array(per).keys()].map((i) => i + from);
+          const use = cat < 0 ? C : [C[cat]];
+          const month = (i) => use.reduce((s, x) => s + x.r[i], 0);
+          const rev = idx.reduce((s, i) => s + month(i), 0) * 1000;
+          const ord = idx.reduce((s, i) => s + use.reduce((t, x) => t + (x.r[i] * 1000) / x.p, 0), 0);
+          $("kRev").textContent = "GH₵ " + fmt(rev);
+          $("kOrd").textContent = fmt(ord);
+          $("kAvg").textContent = "GH₵ " + fmt(rev / ord);
+          const g = (month(idx[idx.length - 1]) / month(idx[0]) - 1) * 100;
+          $("kGro").textContent = (g >= 0 ? "▲ " : "▼ ") + Math.abs(g).toFixed(1) + "%";
+          const vals = idx.map(month), max = Math.max(...vals) * 1.15;
+          let b = '<svg viewBox="0 0 560 240" role="img" aria-label="Revenue by month">';
+          [0, .5, 1].forEach((f) => { const y = 200 - f * 170; b += `<line x1="30" x2="550" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="24" y="${y + 4}" text-anchor="end" font-size="11" fill="var(--grey)">${Math.round(max * f)}</text>`; });
+          const bw = 520 / vals.length;
+          vals.forEach((v, i) => { const h = (v / max) * 170, x = 30 + i * bw + bw * .2;
+            b += `<rect x="${x}" y="${200 - h}" width="${bw * .6}" height="${h}" rx="3" fill="${i === vals.length - 1 ? "#0057b8" : "#5aa9ff"}"/><text x="${x + bw * .3}" y="${192 - h}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">${v.toFixed(1)}</text><text x="${x + bw * .3}" y="222" text-anchor="middle" font-size="12" fill="var(--grey)">${M[idx[i]]}</text>`; });
+          $("dBars").innerHTML = b + "</svg>";
+          const tot = C.map((x) => idx.reduce((s, i) => s + x.r[i], 0)), sum = tot.reduce((a, b) => a + b, 0);
+          let a0 = -Math.PI / 2, d = '<svg viewBox="0 0 200 200" role="img" aria-label="Share by category">';
+          tot.forEach((v, i) => { const a1 = a0 + (v / sum) * 2 * Math.PI, big = a1 - a0 > Math.PI ? 1 : 0, R = 80, r = 50;
+            const p = (a, rad) => `${100 + rad * Math.cos(a)} ${100 + rad * Math.sin(a)}`;
+            d += `<path d="M${p(a0, R)} A${R} ${R} 0 ${big} 1 ${p(a1 - .001, R)} L${p(a1 - .001, r)} A${r} ${r} 0 ${big} 0 ${p(a0, r)}Z" fill="${C[i].c}" opacity="${cat < 0 || cat === i ? 1 : .22}"/>`; a0 = a1; });
+          $("dDonut").innerHTML = d + "</svg>";
+          $("dLegend").innerHTML = C.map((x, i) => `<li style="opacity:${cat < 0 || cat === i ? 1 : .45}"><span><i style="background:${x.c}"></i>${x.n}</span><b>${((tot[i] / sum) * 100).toFixed(0)}%</b></li>`).join("");
+        }
+        $("dCat").addEventListener("change", render);
+        $("dPer").addEventListener("change", render);
+        render();
+      })();
+    
+      // Data wrangling demo
+const RAW=[
+["  kwame  mensah ","024-412-3456","12/03/2021","Accra","active"],
+["AMA SERWAA","+233 20 555 1234","2021-07-04","accra ","Active"],
+["Kofi Boateng","0277 889 900","30 Nov 2020","KUMASI","Active"],
+["kwame mensah","0244123456","March 12, 2021","ACCRA","ACTIVE"],
+["Efua Owusu","","05/09/2022","Kumasi","inactive"],
+["yaw ANKRAH","0501234567","2020/11/29","Tema","Active"],
+["Abena Pokua","0553  21 4488","15-01-2023","tema","active"],
+["AMA SERWAA","0205551234","04 Jul 2021","Accra","Active"]];
+const MON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+const tc=s=>s.trim().replace(/\s+/g," ").toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+const ph=s=>{let d=s.replace(/\D/g,"");if(d.startsWith("233"))d="0"+d.slice(3);return d.length===10?d:""};
+const iso=(y,m,d)=>y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+const pd=s=>{s=s.trim();let m;
+ if(m=s.match(/^(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})$/))return iso(m[1],m[2],m[3]);
+ if(m=s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/))return iso(m[3],m[2],m[1]);
+ m=s.match(/^([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/);
+ if(m&&MON[m[1].slice(0,3).toLowerCase()])return iso(m[3],MON[m[1].slice(0,3).toLowerCase()],m[2]);
+ m=s.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})$/);
+ if(m&&MON[m[2].slice(0,3).toLowerCase()])return iso(m[3],MON[m[2].slice(0,3).toLowerCase()],m[1]);
+ return ""};
+function wrangle(rows){const seen=new Set(),out=[],dup=[],st={names:0,phones:0,dates:0,tidy:0,dups:0,missing:0};
+ rows.forEach((r,i)=>{const c=[tc(r[0]),ph(r[1]),pd(r[2]),tc(r[3]),tc(r[4])],k=c[0].toLowerCase()+"|"+c[1];
+  if(seen.has(k)){dup.push(i);st.dups++;return}seen.add(k);
+  const ch=[c[0]!==r[0],c[1]!==r[1],c[2]!==r[2],c[3]!==r[3]||c[4]!==r[4]];
+  st.names+=ch[0];st.phones+=ch[1];st.dates+=ch[2];st.tidy+=ch[3];if(!c[1])st.missing++;
+  out.push({c,ch:[ch[0],ch[1],ch[2],c[3]!==r[3],c[4]!==r[4]]})});
+ return{out,dup,st}}
+
+(() => {
+  const $ = (id) => document.getElementById(id), H = ["Name","Phone","Joined","Branch","Status"];
+  const th = "<thead><tr>" + H.map((h) => "<th>" + h + "</th>").join("") + "</tr></thead>";
+  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const csv = (rows) => [H, ...rows].map((r) => r.map((v) => '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("\n");
+  const save = (name, text) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type: "text/csv" })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
+  let cleaned = null, dupRows = [];
+  const drawRaw = () => { $("wrRaw").innerHTML = th + "<tbody>" + RAW.map((r, i) => '<tr class="' + (dupRows.includes(i) ? "dup" : "") + '">' + r.map((v) => "<td>" + (esc(v).replace(/ /g, "&nbsp;") || "&nbsp;") + "</td>").join("") + "</tr>").join("") + "</tbody>"; };
+  const reset = () => { cleaned = null; dupRows = []; drawRaw(); $("wrOut").innerHTML = '<tbody><tr><td class="empty">Press “Clean the data” to see the result.</td></tr></tbody>'; $("wrSum").textContent = ""; document.querySelectorAll("#wrSteps li").forEach((l) => l.classList.remove("done")); $("wrGo").disabled = false; $("wrReset").hidden = true; };
+  $("wrGo").addEventListener("click", () => {
+    $("wrGo").disabled = true;
+    const w = wrangle(RAW), li = document.querySelectorAll("#wrSteps li");
+    li.forEach((l, i) => setTimeout(() => l.classList.add("done"), i * 450));
+    setTimeout(() => {
+      cleaned = w.out.map((o) => o.c); dupRows = w.dup; drawRaw();
+      $("wrOut").innerHTML = th + "<tbody>" + w.out.map((o) => "<tr>" + o.c.map((v, j) => '<td class="' + (j === 1 && !v ? "miss" : o.ch[j] ? "chg" : "") + '">' + (j === 1 && !v ? "Missing" : esc(v)) + "</td>").join("") + "</tr>").join("") + "</tbody>";
+      const n = w.st;
+      $("wrSum").textContent = RAW.length + " rows became " + w.out.length + " clean records: " + n.dups + " duplicates removed, " + n.names + " names, " + n.phones + " phone numbers and " + n.dates + " dates standardised, " + n.missing + " missing value flagged.";
+      $("wrReset").hidden = false;
+    }, li.length * 450 + 200);
+  });
+  $("wrReset").addEventListener("click", reset);
+  reset();
+})();
+    </script>
+</body>
+</html>
