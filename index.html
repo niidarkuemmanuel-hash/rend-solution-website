@@ -332,19 +332,27 @@ body{overflow-x:clip}
 <div class="hero-cta"><a href="#contact" class="btn">Start a project &nbsp; →</a><a href="#work" class="browse">Explore our work ↓</a></div></div>
 <div class="deck"><span class="edition" aria-hidden="true"></span>
 <button class="prints" aria-label="Enlarge featured artwork"><img alt="" src="images/touch-by-beauty.jpg"><img alt="" src="images/cooking-without-fire.jpg"><img alt="Stacy birthday portrait" src="images/stacy.jpg"></button>
-<div class="caption"><small id="editionCount">01 / 06</small><span aria-live="polite" id="feature">Stacy · Birthday portrait</span><button aria-label="Previous design">←</button><button aria-label="Next design">→</button></div></div>
+<div class="caption"><small id="editionCount">01 / 08</small><span aria-live="polite" id="feature">Stacy · Birthday portrait</span><button aria-label="Previous design">←</button><button aria-label="Next design">→</button></div></div>
 </div></section>
 <div class="ribbon" aria-label="Browse projects by service"><div class="wrap"><a href="#design">Brand identity</a><b></b><a href="#web">Web design</a><b></b><a href="#analytics">Data analytics</a><b></b><a href="#motion">Motion graphics</a></div></div>
 <section class="portfolio" id="work">
       <div class="wrap">
-        <div class="showcase-title"><div><span class="eyebrow">01 &nbsp; / &nbsp; Portfolio</span><h2>Our <i>work.</i></h2></div><span id="resultCount" aria-live="polite">14 projects</span>
+        <div class="showcase-title"><div><span class="eyebrow">01 &nbsp; / &nbsp; Portfolio</span><h2>Our <i>work.</i></h2></div><span id="resultCount" aria-live="polite">16 projects</span>
 </div><div class="filterbar"><div class="categories" role="group" aria-label="Choose work category">
 <button data-kind="all" aria-pressed="true" aria-controls="work-design work-analytics work-web">All Work</button>
 <button data-kind="design" aria-pressed="false" aria-controls="work-design">Graphic Design</button>
 <button data-kind="analytics" aria-pressed="false" aria-controls="work-analytics">Analytics</button>
 <button data-kind="web" aria-pressed="false" aria-controls="work-web">Web Development</button>
 </div></div>
-<div id="work-design" class="collection" aria-label="Graphic design" role="region"><h3 class="collection-name">Graphic Design <small>09</small></h3><div class="work-grid">
+<div id="work-design" class="collection" aria-label="Graphic design" role="region"><h3 class="collection-name">Graphic Design <small>11</small></h3><div class="work-grid">
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View Rend Solutions business card">
+            <div class="work-img"><img src="images/rend-solutions-card.jpg" alt="Rend Solutions business card, front and back" loading="lazy"></div>
+            <div class="work-info"><h3>Rend Solutions</h3><p>Business card design</p></div>
+          </div>
+          <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View Emmanuel Robertson business card">
+            <div class="work-img"><img src="images/emmanuel-robertson-card.jpg" alt="Emmanuel Robertson business card, front and back" loading="lazy"></div>
+            <div class="work-info"><h3>Emmanuel Robertson</h3><p>Business card design</p></div>
+          </div>
           <div class="work-item" data-cat="branding" tabindex="0" role="button" aria-label="View Fihankra Festival">
             <div class="work-img">
               
@@ -637,7 +645,7 @@ body{overflow-x:clip}
     categories.forEach(b=>b.setAttribute('aria-pressed', String(b===selected)));
     const ids=selected.getAttribute('aria-controls').split(' ');
     document.querySelectorAll('.collection').forEach(panel=>panel.hidden=!ids.includes(panel.id));
-    document.getElementById('resultCount').textContent=({all:14,design:9,analytics:3,web:2})[kind]+' projects';
+    document.getElementById('resultCount').textContent=({all:16,design:11,analytics:3,web:2})[kind]+' projects';
     if(!ids.includes('work-design'))document.querySelectorAll('#work video').forEach(v=>v.pause());
   }
   function followWork(){
@@ -841,12 +849,12 @@ function wrangle(rows){const seen=new Set(),out=[],dup=[],st={names:0,phones:0,d
 })();
 </script><script>
 const gallery=[...document.querySelectorAll('[data-cat="branding"]')];
-const order=[5,4,0,3,2,1];
+const order=[7,0,6,2,1,5,4,3];
 const sheets=document.querySelectorAll('.prints img');
 let current=0;
 function showPrint(i){
  current=(i+order.length)%order.length;
- document.getElementById('editionCount').textContent='0'+(current+1)+' / 06';
+ document.getElementById('editionCount').textContent='0'+(current+1)+' / 08';
  const item=gallery[order[current]];
  [-1,1,0].forEach((offset,n)=>{
   const image=gallery[order[(current+offset+order.length)%order.length]].querySelector('img');
